@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Code Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>AI Code Assistant</h1>
+
+    <textarea id="prompt" placeholder="Ask me to generate, explain or debug code..."></textarea>
+
+    <br><br>
+
+    <button onclick="askAI()">Ask AI</button>
+
+    <hr>
+
+    <pre id="output"></pre>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
